@@ -62,7 +62,7 @@ CREATE TABLE mock_data (
     PRIMARY KEY (source_file, id)
 );
 
--- Загружаем файлы по одному, чтобы сохранить имя файла рядом с каждой строкой.
+
 DO $$
 DECLARE
     filename text;
